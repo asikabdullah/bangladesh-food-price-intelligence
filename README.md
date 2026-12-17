@@ -1,6 +1,6 @@
 # Bangladesh Essential Food Price & Supply Shock Intelligence Engine
 
-[![CI](https://github.com/YOUR_USERNAME/bangladesh-food-price-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/bangladesh-food-price-intelligence/actions/workflows/ci.yml)
+[![CI](https://github.com/asikabdullah/bangladesh-food-price-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/asikabdullah/bangladesh-food-price-intelligence/actions/workflows/ci.yml)
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
 
 An end-to-end **Bangladesh Commodity Price Forecasting, Supply Shock Detection, and Regional Spread Analytics** system built on **11 years of real market observations (2016–2026)** across **all 8 divisions** (`Dhaka`, `Chattogram`, `Rajshahi`, `Khulna`, `Sylhet`, `Rangpur`, `Barisal`, `Mymensingh`).
@@ -49,7 +49,7 @@ An end-to-end **Bangladesh Commodity Price Forecasting, Supply Shock Detection, 
 
 ### Local Python Setup
 ```powershell
-git clone https://github.com/YOUR_USERNAME/bangladesh-food-price-intelligence.git
+git clone https://github.com/asikabdullah/bangladesh-food-price-intelligence.git
 cd bangladesh-food-price-intelligence
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
