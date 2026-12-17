@@ -1,7 +1,9 @@
 # Bangladesh Essential Food Price & Supply Shock Intelligence Engine
 
 [![CI](https://github.com/asikabdullah/bangladesh-food-price-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/asikabdullah/bangladesh-food-price-intelligence/actions/workflows/ci.yml)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://asik-bd-food-prices.streamlit.app/)
+
+**Live Interactive Dashboard:** https://asik-bd-food-prices.streamlit.app/
 
 An end-to-end **Bangladesh Commodity Price Forecasting, Supply Shock Detection, and Regional Spread Analytics** system built on **11 years of real market observations (2016–2026)** across **all 8 divisions** (`Dhaka`, `Chattogram`, `Rajshahi`, `Khulna`, `Sylhet`, `Rangpur`, `Barisal`, `Mymensingh`).
 
