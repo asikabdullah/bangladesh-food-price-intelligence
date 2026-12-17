@@ -1,0 +1,946 @@
+{
+  "Rice (coarse)": {
+    "unit": "KG",
+    "holdout_months": 6,
+    "overall": {
+      "lightgbm": {
+        "mae_bdt": 1.66,
+        "rmse_bdt": 1.95,
+        "mape_pct": 3.44,
+        "wape_pct": 3.42
+      },
+      "prophet": {
+        "mae_bdt": 6.9,
+        "rmse_bdt": 7.4,
+        "mape_pct": 14.33,
+        "wape_pct": 14.25
+      },
+      "ensemble": {
+        "mae_bdt": 2.82,
+        "rmse_bdt": 3.18,
+        "mape_pct": 5.9,
+        "wape_pct": 5.83
+      }
+    },
+    "by_division": {
+      "Dhaka": {
+        "lightgbm": {
+          "mae_bdt": 0.71,
+          "rmse_bdt": 0.88,
+          "mape_pct": 1.44,
+          "wape_pct": 1.44
+        },
+        "prophet": {
+          "mae_bdt": 8.08,
+          "rmse_bdt": 8.35,
+          "mape_pct": 16.45,
+          "wape_pct": 16.46
+        },
+        "ensemble": {
+          "mae_bdt": 2.84,
+          "rmse_bdt": 2.92,
+          "mape_pct": 5.79,
+          "wape_pct": 5.79
+        }
+      },
+      "Chittagong": {
+        "lightgbm": {
+          "mae_bdt": 2.12,
+          "rmse_bdt": 2.54,
+          "mape_pct": 4.46,
+          "wape_pct": 4.36
+        },
+        "prophet": {
+          "mae_bdt": 5.23,
+          "rmse_bdt": 5.76,
+          "mape_pct": 10.94,
+          "wape_pct": 10.75
+        },
+        "ensemble": {
+          "mae_bdt": 3.21,
+          "rmse_bdt": 3.73,
+          "mape_pct": 6.74,
+          "wape_pct": 6.59
+        }
+      },
+      "Rajshahi": {
+        "lightgbm": {
+          "mae_bdt": 1.67,
+          "rmse_bdt": 1.76,
+          "mape_pct": 3.41,
+          "wape_pct": 3.41
+        },
+        "prophet": {
+          "mae_bdt": 5.48,
+          "rmse_bdt": 5.67,
+          "mape_pct": 11.22,
+          "wape_pct": 11.17
+        },
+        "ensemble": {
+          "mae_bdt": 1.19,
+          "rmse_bdt": 1.42,
+          "mape_pct": 2.46,
+          "wape_pct": 2.44
+        }
+      },
+      "Khulna": {
+        "lightgbm": {
+          "mae_bdt": 1.28,
+          "rmse_bdt": 1.4,
+          "mape_pct": 2.68,
+          "wape_pct": 2.68
+        },
+        "prophet": {
+          "mae_bdt": 8.98,
+          "rmse_bdt": 9.03,
+          "mape_pct": 18.84,
+          "wape_pct": 18.83
+        },
+        "ensemble": {
+          "mae_bdt": 3.7,
+          "rmse_bdt": 3.87,
+          "mape_pct": 7.78,
+          "wape_pct": 7.76
+        }
+      },
+      "Sylhet": {
+        "lightgbm": {
+          "mae_bdt": 1.82,
+          "rmse_bdt": 2.17,
+          "mape_pct": 3.8,
+          "wape_pct": 3.72
+        },
+        "prophet": {
+          "mae_bdt": 7.32,
+          "rmse_bdt": 7.34,
+          "mape_pct": 15.03,
+          "wape_pct": 14.99
+        },
+        "ensemble": {
+          "mae_bdt": 3.57,
+          "rmse_bdt": 3.8,
+          "mape_pct": 7.4,
+          "wape_pct": 7.31
+        }
+      },
+      "Rangpur": {
+        "lightgbm": {
+          "mae_bdt": 1.73,
+          "rmse_bdt": 1.92,
+          "mape_pct": 3.86,
+          "wape_pct": 3.85
+        },
+        "prophet": {
+          "mae_bdt": 6.49,
+          "rmse_bdt": 6.52,
+          "mape_pct": 14.43,
+          "wape_pct": 14.42
+        },
+        "ensemble": {
+          "mae_bdt": 3.54,
+          "rmse_bdt": 3.65,
+          "mape_pct": 7.88,
+          "wape_pct": 7.87
+        }
+      },
+      "Barisal": {
+        "lightgbm": {
+          "mae_bdt": 1.38,
+          "rmse_bdt": 1.53,
+          "mape_pct": 2.78,
+          "wape_pct": 2.79
+        },
+        "prophet": {
+          "mae_bdt": 10.31,
+          "rmse_bdt": 10.45,
+          "mape_pct": 20.89,
+          "wape_pct": 20.87
+        },
+        "ensemble": {
+          "mae_bdt": 3.3,
+          "rmse_bdt": 3.44,
+          "mape_pct": 6.69,
+          "wape_pct": 6.67
+        }
+      },
+      "Mymensingh": {
+        "lightgbm": {
+          "mae_bdt": 2.56,
+          "rmse_bdt": 2.74,
+          "mape_pct": 5.08,
+          "wape_pct": 5.12
+        },
+        "prophet": {
+          "mae_bdt": 3.35,
+          "rmse_bdt": 3.92,
+          "mape_pct": 6.82,
+          "wape_pct": 6.72
+        },
+        "ensemble": {
+          "mae_bdt": 1.22,
+          "rmse_bdt": 1.39,
+          "mape_pct": 2.44,
+          "wape_pct": 2.45
+        }
+      }
+    },
+    "feature_importances": [
+      {
+        "feature": "lag_1",
+        "importance": 0.1208
+      },
+      {
+        "feature": "mom_pct_lag1",
+        "importance": 0.1031
+      },
+      {
+        "feature": "roll_std_6",
+        "importance": 0.0871
+      },
+      {
+        "feature": "temp_c",
+        "importance": 0.0763
+      },
+      {
+        "feature": "implied_fx_bdt_usd",
+        "importance": 0.0743
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.0689
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.0632
+      },
+      {
+        "feature": "rainfall_mm",
+        "importance": 0.0612
+      },
+      {
+        "feature": "trend_idx",
+        "importance": 0.0599
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.0423
+      },
+      {
+        "feature": "division_id",
+        "importance": 0.0397
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.0382
+      }
+    ]
+  },
+  "Wheat flour": {
+    "unit": "KG",
+    "holdout_months": 6,
+    "overall": {
+      "lightgbm": {
+        "mae_bdt": 3.11,
+        "rmse_bdt": 3.81,
+        "mape_pct": 5.31,
+        "wape_pct": 5.45
+      },
+      "prophet": {
+        "mae_bdt": 8.09,
+        "rmse_bdt": 8.61,
+        "mape_pct": 14.0,
+        "wape_pct": 14.18
+      },
+      "ensemble": {
+        "mae_bdt": 4.92,
+        "rmse_bdt": 5.52,
+        "mape_pct": 8.46,
+        "wape_pct": 8.62
+      }
+    },
+    "by_division": {
+      "Dhaka": {
+        "lightgbm": {
+          "mae_bdt": 4.21,
+          "rmse_bdt": 4.43,
+          "mape_pct": 7.27,
+          "wape_pct": 7.35
+        },
+        "prophet": {
+          "mae_bdt": 5.7,
+          "rmse_bdt": 6.19,
+          "mape_pct": 9.79,
+          "wape_pct": 9.93
+        },
+        "ensemble": {
+          "mae_bdt": 4.81,
+          "rmse_bdt": 5.12,
+          "mape_pct": 8.28,
+          "wape_pct": 8.38
+        }
+      },
+      "Chittagong": {
+        "lightgbm": {
+          "mae_bdt": 4.13,
+          "rmse_bdt": 4.78,
+          "mape_pct": 6.93,
+          "wape_pct": 7.04
+        },
+        "prophet": {
+          "mae_bdt": 10.45,
+          "rmse_bdt": 10.71,
+          "mape_pct": 17.71,
+          "wape_pct": 17.81
+        },
+        "ensemble": {
+          "mae_bdt": 6.65,
+          "rmse_bdt": 7.07,
+          "mape_pct": 11.24,
+          "wape_pct": 11.35
+        }
+      },
+      "Rajshahi": {
+        "lightgbm": {
+          "mae_bdt": 2.58,
+          "rmse_bdt": 2.77,
+          "mape_pct": 4.63,
+          "wape_pct": 4.61
+        },
+        "prophet": {
+          "mae_bdt": 6.62,
+          "rmse_bdt": 6.83,
+          "mape_pct": 11.78,
+          "wape_pct": 11.84
+        },
+        "ensemble": {
+          "mae_bdt": 4.19,
+          "rmse_bdt": 4.29,
+          "mape_pct": 7.5,
+          "wape_pct": 7.51
+        }
+      },
+      "Khulna": {
+        "lightgbm": {
+          "mae_bdt": 1.84,
+          "rmse_bdt": 2.34,
+          "mape_pct": 3.22,
+          "wape_pct": 3.31
+        },
+        "prophet": {
+          "mae_bdt": 7.01,
+          "rmse_bdt": 7.46,
+          "mape_pct": 12.44,
+          "wape_pct": 12.61
+        },
+        "ensemble": {
+          "mae_bdt": 3.9,
+          "rmse_bdt": 4.31,
+          "mape_pct": 6.91,
+          "wape_pct": 7.03
+        }
+      },
+      "Sylhet": {
+        "lightgbm": {
+          "mae_bdt": 3.46,
+          "rmse_bdt": 4.17,
+          "mape_pct": 5.68,
+          "wape_pct": 5.77
+        },
+        "prophet": {
+          "mae_bdt": 10.41,
+          "rmse_bdt": 10.75,
+          "mape_pct": 17.28,
+          "wape_pct": 17.38
+        },
+        "ensemble": {
+          "mae_bdt": 5.46,
+          "rmse_bdt": 6.33,
+          "mape_pct": 8.98,
+          "wape_pct": 9.11
+        }
+      },
+      "Rangpur": {
+        "lightgbm": {
+          "mae_bdt": 1.54,
+          "rmse_bdt": 1.86,
+          "mape_pct": 2.77,
+          "wape_pct": 2.83
+        },
+        "prophet": {
+          "mae_bdt": 7.31,
+          "rmse_bdt": 7.66,
+          "mape_pct": 13.29,
+          "wape_pct": 13.42
+        },
+        "ensemble": {
+          "mae_bdt": 3.37,
+          "rmse_bdt": 3.86,
+          "mape_pct": 6.05,
+          "wape_pct": 6.18
+        }
+      },
+      "Barisal": {
+        "lightgbm": {
+          "mae_bdt": 3.92,
+          "rmse_bdt": 4.98,
+          "mape_pct": 6.52,
+          "wape_pct": 6.76
+        },
+        "prophet": {
+          "mae_bdt": 8.6,
+          "rmse_bdt": 8.95,
+          "mape_pct": 14.65,
+          "wape_pct": 14.82
+        },
+        "ensemble": {
+          "mae_bdt": 5.79,
+          "rmse_bdt": 6.44,
+          "mape_pct": 9.77,
+          "wape_pct": 9.98
+        }
+      },
+      "Mymensingh": {
+        "lightgbm": {
+          "mae_bdt": 3.18,
+          "rmse_bdt": 3.81,
+          "mape_pct": 5.47,
+          "wape_pct": 5.65
+        },
+        "prophet": {
+          "mae_bdt": 8.61,
+          "rmse_bdt": 9.14,
+          "mape_pct": 15.07,
+          "wape_pct": 15.29
+        },
+        "ensemble": {
+          "mae_bdt": 5.16,
+          "rmse_bdt": 5.82,
+          "mape_pct": 8.95,
+          "wape_pct": 9.17
+        }
+      }
+    },
+    "feature_importances": [
+      {
+        "feature": "mom_pct_lag1",
+        "importance": 0.1579
+      },
+      {
+        "feature": "lag_1",
+        "importance": 0.1355
+      },
+      {
+        "feature": "roll_std_6",
+        "importance": 0.073
+      },
+      {
+        "feature": "trend_idx",
+        "importance": 0.0658
+      },
+      {
+        "feature": "rainfall_mm",
+        "importance": 0.0616
+      },
+      {
+        "feature": "implied_fx_bdt_usd",
+        "importance": 0.0596
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.0588
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.057
+      },
+      {
+        "feature": "temp_c",
+        "importance": 0.0548
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.0542
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.0397
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.0384
+      }
+    ]
+  },
+  "Lentils (masur)": {
+    "unit": "KG",
+    "holdout_months": 6,
+    "overall": {
+      "lightgbm": {
+        "mae_bdt": 4.13,
+        "rmse_bdt": 5.53,
+        "mape_pct": 4.47,
+        "wape_pct": 4.45
+      },
+      "prophet": {
+        "mae_bdt": 3.45,
+        "rmse_bdt": 4.7,
+        "mape_pct": 3.71,
+        "wape_pct": 3.71
+      },
+      "ensemble": {
+        "mae_bdt": 3.22,
+        "rmse_bdt": 4.49,
+        "mape_pct": 3.47,
+        "wape_pct": 3.46
+      }
+    },
+    "by_division": {
+      "Dhaka": {
+        "lightgbm": {
+          "mae_bdt": 1.85,
+          "rmse_bdt": 2.16,
+          "mape_pct": 2.0,
+          "wape_pct": 2.0
+        },
+        "prophet": {
+          "mae_bdt": 1.85,
+          "rmse_bdt": 2.69,
+          "mape_pct": 2.0,
+          "wape_pct": 2.0
+        },
+        "ensemble": {
+          "mae_bdt": 1.54,
+          "rmse_bdt": 1.58,
+          "mape_pct": 1.66,
+          "wape_pct": 1.66
+        }
+      },
+      "Chittagong": {
+        "lightgbm": {
+          "mae_bdt": 1.61,
+          "rmse_bdt": 1.72,
+          "mape_pct": 1.73,
+          "wape_pct": 1.73
+        },
+        "prophet": {
+          "mae_bdt": 1.85,
+          "rmse_bdt": 2.47,
+          "mape_pct": 1.99,
+          "wape_pct": 1.99
+        },
+        "ensemble": {
+          "mae_bdt": 0.65,
+          "rmse_bdt": 0.68,
+          "mape_pct": 0.7,
+          "wape_pct": 0.7
+        }
+      },
+      "Rajshahi": {
+        "lightgbm": {
+          "mae_bdt": 1.91,
+          "rmse_bdt": 2.25,
+          "mape_pct": 2.06,
+          "wape_pct": 2.06
+        },
+        "prophet": {
+          "mae_bdt": 1.94,
+          "rmse_bdt": 2.05,
+          "mape_pct": 2.1,
+          "wape_pct": 2.1
+        },
+        "ensemble": {
+          "mae_bdt": 1.61,
+          "rmse_bdt": 1.76,
+          "mape_pct": 1.75,
+          "wape_pct": 1.74
+        }
+      },
+      "Khulna": {
+        "lightgbm": {
+          "mae_bdt": 2.41,
+          "rmse_bdt": 2.72,
+          "mape_pct": 2.61,
+          "wape_pct": 2.6
+        },
+        "prophet": {
+          "mae_bdt": 3.21,
+          "rmse_bdt": 3.51,
+          "mape_pct": 3.46,
+          "wape_pct": 3.46
+        },
+        "ensemble": {
+          "mae_bdt": 2.73,
+          "rmse_bdt": 2.86,
+          "mape_pct": 2.95,
+          "wape_pct": 2.94
+        }
+      },
+      "Sylhet": {
+        "lightgbm": {
+          "mae_bdt": 12.03,
+          "rmse_bdt": 12.17,
+          "mape_pct": 13.33,
+          "wape_pct": 13.31
+        },
+        "prophet": {
+          "mae_bdt": 6.2,
+          "rmse_bdt": 6.71,
+          "mape_pct": 6.9,
+          "wape_pct": 6.86
+        },
+        "ensemble": {
+          "mae_bdt": 9.7,
+          "rmse_bdt": 9.87,
+          "mape_pct": 10.76,
+          "wape_pct": 10.73
+        }
+      },
+      "Rangpur": {
+        "lightgbm": {
+          "mae_bdt": 4.58,
+          "rmse_bdt": 4.95,
+          "mape_pct": 4.79,
+          "wape_pct": 4.78
+        },
+        "prophet": {
+          "mae_bdt": 2.66,
+          "rmse_bdt": 3.65,
+          "mape_pct": 2.8,
+          "wape_pct": 2.78
+        },
+        "ensemble": {
+          "mae_bdt": 3.76,
+          "rmse_bdt": 4.15,
+          "mape_pct": 3.94,
+          "wape_pct": 3.92
+        }
+      },
+      "Barisal": {
+        "lightgbm": {
+          "mae_bdt": 2.21,
+          "rmse_bdt": 2.26,
+          "mape_pct": 2.49,
+          "wape_pct": 2.49
+        },
+        "prophet": {
+          "mae_bdt": 5.0,
+          "rmse_bdt": 6.06,
+          "mape_pct": 5.59,
+          "wape_pct": 5.64
+        },
+        "ensemble": {
+          "mae_bdt": 1.3,
+          "rmse_bdt": 1.64,
+          "mape_pct": 1.45,
+          "wape_pct": 1.47
+        }
+      },
+      "Mymensingh": {
+        "lightgbm": {
+          "mae_bdt": 6.45,
+          "rmse_bdt": 6.87,
+          "mape_pct": 6.72,
+          "wape_pct": 6.66
+        },
+        "prophet": {
+          "mae_bdt": 4.88,
+          "rmse_bdt": 7.2,
+          "mape_pct": 4.88,
+          "wape_pct": 5.03
+        },
+        "ensemble": {
+          "mae_bdt": 4.44,
+          "rmse_bdt": 5.47,
+          "mape_pct": 4.57,
+          "wape_pct": 4.58
+        }
+      }
+    },
+    "feature_importances": [
+      {
+        "feature": "lag_1",
+        "importance": 0.1129
+      },
+      {
+        "feature": "rainfall_mm",
+        "importance": 0.1068
+      },
+      {
+        "feature": "mom_pct_lag1",
+        "importance": 0.0921
+      },
+      {
+        "feature": "roll_std_6",
+        "importance": 0.0857
+      },
+      {
+        "feature": "trend_idx",
+        "importance": 0.077
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.0682
+      },
+      {
+        "feature": "implied_fx_bdt_usd",
+        "importance": 0.0594
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.0572
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.0482
+      },
+      {
+        "feature": "temp_c",
+        "importance": 0.045
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.0436
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.0414
+      }
+    ]
+  },
+  "Oil (palm)": {
+    "unit": "L",
+    "holdout_months": 6,
+    "overall": {
+      "lightgbm": {
+        "mae_bdt": 5.81,
+        "rmse_bdt": 7.01,
+        "mape_pct": 3.42,
+        "wape_pct": 3.43
+      },
+      "prophet": {
+        "mae_bdt": 8.92,
+        "rmse_bdt": 10.65,
+        "mape_pct": 5.28,
+        "wape_pct": 5.27
+      },
+      "ensemble": {
+        "mae_bdt": 3.15,
+        "rmse_bdt": 4.08,
+        "mape_pct": 1.86,
+        "wape_pct": 1.87
+      }
+    },
+    "by_division": {
+      "Dhaka": {
+        "lightgbm": {
+          "mae_bdt": 5.75,
+          "rmse_bdt": 6.65,
+          "mape_pct": 3.41,
+          "wape_pct": 3.43
+        },
+        "prophet": {
+          "mae_bdt": 12.0,
+          "rmse_bdt": 12.92,
+          "mape_pct": 7.17,
+          "wape_pct": 7.16
+        },
+        "ensemble": {
+          "mae_bdt": 2.28,
+          "rmse_bdt": 3.22,
+          "mape_pct": 1.37,
+          "wape_pct": 1.36
+        }
+      },
+      "Chittagong": {
+        "lightgbm": {
+          "mae_bdt": 5.23,
+          "rmse_bdt": 6.94,
+          "mape_pct": 3.03,
+          "wape_pct": 3.05
+        },
+        "prophet": {
+          "mae_bdt": 9.28,
+          "rmse_bdt": 10.39,
+          "mape_pct": 5.41,
+          "wape_pct": 5.41
+        },
+        "ensemble": {
+          "mae_bdt": 2.62,
+          "rmse_bdt": 3.43,
+          "mape_pct": 1.53,
+          "wape_pct": 1.53
+        }
+      },
+      "Rajshahi": {
+        "lightgbm": {
+          "mae_bdt": 4.28,
+          "rmse_bdt": 4.83,
+          "mape_pct": 2.58,
+          "wape_pct": 2.58
+        },
+        "prophet": {
+          "mae_bdt": 7.31,
+          "rmse_bdt": 8.29,
+          "mape_pct": 4.4,
+          "wape_pct": 4.41
+        },
+        "ensemble": {
+          "mae_bdt": 2.13,
+          "rmse_bdt": 2.44,
+          "mape_pct": 1.28,
+          "wape_pct": 1.28
+        }
+      },
+      "Khulna": {
+        "lightgbm": {
+          "mae_bdt": 4.67,
+          "rmse_bdt": 5.65,
+          "mape_pct": 2.78,
+          "wape_pct": 2.79
+        },
+        "prophet": {
+          "mae_bdt": 8.51,
+          "rmse_bdt": 9.21,
+          "mape_pct": 5.08,
+          "wape_pct": 5.08
+        },
+        "ensemble": {
+          "mae_bdt": 2.43,
+          "rmse_bdt": 2.91,
+          "mape_pct": 1.46,
+          "wape_pct": 1.45
+        }
+      },
+      "Sylhet": {
+        "lightgbm": {
+          "mae_bdt": 5.08,
+          "rmse_bdt": 5.97,
+          "mape_pct": 2.97,
+          "wape_pct": 2.99
+        },
+        "prophet": {
+          "mae_bdt": 17.96,
+          "rmse_bdt": 18.14,
+          "mape_pct": 10.57,
+          "wape_pct": 10.56
+        },
+        "ensemble": {
+          "mae_bdt": 4.78,
+          "rmse_bdt": 5.79,
+          "mape_pct": 2.82,
+          "wape_pct": 2.81
+        }
+      },
+      "Rangpur": {
+        "lightgbm": {
+          "mae_bdt": 9.34,
+          "rmse_bdt": 10.5,
+          "mape_pct": 5.43,
+          "wape_pct": 5.43
+        },
+        "prophet": {
+          "mae_bdt": 4.58,
+          "rmse_bdt": 4.79,
+          "mape_pct": 2.67,
+          "wape_pct": 2.66
+        },
+        "ensemble": {
+          "mae_bdt": 4.83,
+          "rmse_bdt": 5.63,
+          "mape_pct": 2.81,
+          "wape_pct": 2.81
+        }
+      },
+      "Barisal": {
+        "lightgbm": {
+          "mae_bdt": 4.77,
+          "rmse_bdt": 5.0,
+          "mape_pct": 2.82,
+          "wape_pct": 2.82
+        },
+        "prophet": {
+          "mae_bdt": 9.06,
+          "rmse_bdt": 10.85,
+          "mape_pct": 5.36,
+          "wape_pct": 5.36
+        },
+        "ensemble": {
+          "mae_bdt": 1.63,
+          "rmse_bdt": 2.16,
+          "mape_pct": 0.97,
+          "wape_pct": 0.97
+        }
+      },
+      "Mymensingh": {
+        "lightgbm": {
+          "mae_bdt": 7.36,
+          "rmse_bdt": 8.66,
+          "mape_pct": 4.32,
+          "wape_pct": 4.34
+        },
+        "prophet": {
+          "mae_bdt": 2.67,
+          "rmse_bdt": 3.05,
+          "mape_pct": 1.58,
+          "wape_pct": 1.57
+        },
+        "ensemble": {
+          "mae_bdt": 4.54,
+          "rmse_bdt": 5.18,
+          "mape_pct": 2.66,
+          "wape_pct": 2.67
+        }
+      }
+    },
+    "feature_importances": [
+      {
+        "feature": "lag_1",
+        "importance": 0.1217
+      },
+      {
+        "feature": "mom_pct_lag1",
+        "importance": 0.1123
+      },
+      {
+        "feature": "roll_std_6",
+        "importance": 0.0908
+      },
+      {
+        "feature": "trend_idx",
+        "importance": 0.0796
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.0702
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.059
+      },
+      {
+        "feature": "implied_fx_bdt_usd",
+        "importance": 0.0553
+      },
+      {
+        "feature": "temp_c",
+        "importance": 0.0496
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.0493
+      },
+      {
+        "feature": "rainfall_mm",
+        "importance": 0.0489
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.0406
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.0397
+      }
+    ]
+  }
+}
